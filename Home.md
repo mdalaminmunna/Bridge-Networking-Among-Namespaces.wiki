@@ -15,7 +15,7 @@ Packages
 ```
 sudo apt update
 sudo apt upgrade -y
-sudo apt iproute2 -y
+sudo apt install iproute2 -y
 sudo apt install net-tools
 sudo apt install curl telnet tcpdump iputils ping -y
 ```
